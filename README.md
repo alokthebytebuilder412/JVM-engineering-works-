@@ -57,8 +57,6 @@ https://jvmengineeringworks.in/
 
 B.Tech Computer Science Graduate | Software Engineering Trainee | Web Developer
 
-GitHub: https://github.com/alokthebytebuilder412
-
----
+GitHub: https://github.com/alokthebytebuilder412/JVM-engineering-works-
 
 *Built to help businesses establish their digital presence through practical and accessible web solutions.*
