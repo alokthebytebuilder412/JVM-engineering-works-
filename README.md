@@ -23,8 +23,6 @@ The website provides visitors with an overview of the company, its products, and
 
 ## Products & Categories
 
-The website includes dedicated sections for:
-
 - Bunk Houses
 - Shipping Containers
 - Office Containers
@@ -49,7 +47,7 @@ This project provided practical experience in developing real-world business web
 
 ## Live Project
 
-Visit: https://jvmengineeringworks.in/
+https://jvmengineeringworks.in/
 
 ---
 
